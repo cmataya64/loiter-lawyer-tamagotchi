@@ -5,7 +5,8 @@
   "description": "Tamagotchi-like BigLaw associate simulator",
   "scripts": {
     "start": "electron .",
-    "dist": "electron-builder"
+    "dist": "electron-builder",
+    "build": "echo 'Static site — no build needed'"
   },
   "build": {
     "appId": "com.lylecheatem.associatesim",
